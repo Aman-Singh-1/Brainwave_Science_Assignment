@@ -1,0 +1,50 @@
+[
+    {
+        "config_name": "r8_q_proj-v_proj",
+        "rank": 8,
+        "targets": [
+            "q_proj",
+            "v_proj"
+        ],
+        "final_train_loss": 3.1071,
+        "eval_perplexity": 18.0346,
+        "avg_latency_seconds": 1.0378
+    },
+    {
+        "config_name": "r8_q_proj-k_proj-v_proj-o_proj",
+        "rank": 8,
+        "targets": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj"
+        ],
+        "final_train_loss": 2.9348,
+        "eval_perplexity": 15.1916,
+        "avg_latency_seconds": 1.166
+    },
+    {
+        "config_name": "r32_q_proj-v_proj",
+        "rank": 32,
+        "targets": [
+            "q_proj",
+            "v_proj"
+        ],
+        "final_train_loss": 3.1076,
+        "eval_perplexity": 17.9805,
+        "avg_latency_seconds": 1.0222
+    },
+    {
+        "config_name": "r32_q_proj-k_proj-v_proj-o_proj",
+        "rank": 32,
+        "targets": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj"
+        ],
+        "final_train_loss": 2.9369,
+        "eval_perplexity": 15.2297,
+        "avg_latency_seconds": 0.8067
+    }
+]

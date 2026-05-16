@@ -1,0 +1,35 @@
+{
+  "total_conversations": 20,
+  "total_assistant_turns": 42,
+  "strategy_distribution": {
+    "Emotional Validation": {
+      "count": 6,
+      "percentage": 14.29,
+      "over_quota": false
+    },
+    "Reflective Statements": {
+      "count": 7,
+      "percentage": 16.67,
+      "over_quota": false
+    },
+    "Provide Different Perspectives": {
+      "count": 11,
+      "percentage": 26.19,
+      "over_quota": false
+    },
+    "Reframe Negative Thoughts": {
+      "count": 8,
+      "percentage": 19.05,
+      "over_quota": false
+    },
+    "Stress Management": {
+      "count": 10,
+      "percentage": 23.81,
+      "over_quota": false
+    }
+  },
+  "quota_violations": [],
+  "forced_turns": [],
+  "total_quota_violations": 0,
+  "total_forced_turns": 0
+}

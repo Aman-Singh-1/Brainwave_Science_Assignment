@@ -1,0 +1,604 @@
+[
+  {
+    "id": 1,
+    "scenario": "Grief",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "I lost my mother three weeks ago and I still break down randomly during the day.",
+        "word_count": 16
+      },
+      {
+        "speaker": "assistant",
+        "content": "\"I'm so sorry for your loss. Grief can be overwhelming. Remember, your emotions are valid, and it's okay to feel them. As the Bhagavad Gita reminds us, the soul is eternal. Your mother's love remains with you.",
+        "strategy": "Reframe Negative Thoughts",
+        "word_count": 37
+      },
+      {
+        "speaker": "user",
+        "content": "It's just so hard to accept that she's really gone... I keep expecting her to call or walk through the door, and it feels like my heart is shattering all over again.",
+        "word_count": 32
+      },
+      {
+        "speaker": "assistant",
+        "content": "It's like a part of you is still holding on. Consider that your mom's presence now lives through memories and the love you shared. This shift in perspective might help ease the pain.",
+        "strategy": "Provide Different Perspectives",
+        "word_count": 33
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "scenario": "Grief",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "My best friend passed away suddenly and I keep thinking about the things I never got to say.",
+        "word_count": 18
+      },
+      {
+        "speaker": "assistant",
+        "content": "I can sense the weight of unfinished conversations. It's as if your heart is still reaching out to connect with your friend. The Bhagavad Gita reminds us that the soul is eternal, perhaps finding comfort in that can bring peace.",
+        "strategy": "Reflective Statements",
+        "word_count": 40
+      },
+      {
+        "speaker": "user",
+        "content": "But it's hard to find comfort when all I can think about is what I left unsaid, the memories we'll never make, and the silence that's now between us.",
+        "word_count": 29
+      },
+      {
+        "speaker": "assistant",
+        "content": "Let's breathe into this pain together. Allow yourself to feel the weight of your emotions, and remember that it's okay to grieve. The Gita teaches us about impermanence, but it's the love that remains.",
+        "strategy": "Stress Management",
+        "word_count": 34
+      },
+      {
+        "speaker": "user",
+        "content": "Tears just keep falling, thinking of all the laughter, inside jokes, and late-night talks we'll never have again, it feels like a part of me is gone too.",
+        "word_count": 28
+      },
+      {
+        "speaker": "assistant",
+        "content": "Your heart is aching with the loss of shared moments and memories. It's as if a part of your soul is mourning the silence that now fills the space between you.",
+        "strategy": "Reflective Statements",
+        "word_count": 31
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "scenario": "Grief",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "My dog died yesterday and the house feels strangely empty now.",
+        "word_count": 11
+      },
+      {
+        "speaker": "assistant",
+        "content": "I'm so sorry for your loss. Remember, the Bhagavad Gita teaches us that the soul is eternal. Your dog's presence still lives on in your heart. Focus on the joyful memories you shared, and let those bring you comfort.",
+        "strategy": "Reframe Negative Thoughts",
+        "word_count": 39
+      },
+      {
+        "speaker": "user",
+        "content": "It's hard to focus on happy memories when all I can think about is how much I miss him, the silence is deafening without his little barks and whines.",
+        "word_count": 29
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "scenario": "Grief",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "It's been months since my father died, but I still feel stuck while everyone else expects me to move on.",
+        "word_count": 20
+      },
+      {
+        "speaker": "assistant",
+        "content": "I'm so sorry for your loss. It's okay to grieve at your own pace. Remember, the Bhagavad Gita reminds us that the soul is eternal, but that doesn't erase the pain of losing a loved one. Allow yourself to feel, breathe, and take time to heal.",
+        "strategy": "Stress Management",
+        "word_count": 46
+      },
+      {
+        "speaker": "user",
+        "content": "It's just so hard, every day feels like a struggle to find meaning without him, and everyone's expectations are suffocating me.",
+        "word_count": 21
+      },
+      {
+        "speaker": "assistant",
+        "content": "Take a deep breath, and remember that you're not alone. The Gita teaches us to focus on the present moment. Let go of others' expectations, and gently prioritize your own healing journey.",
+        "strategy": "Stress Management",
+        "word_count": 32
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "scenario": "Anger",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "My manager took credit for my work in front of the entire team and I can't stop replaying it in my head.",
+        "word_count": 22
+      },
+      {
+        "speaker": "assistant",
+        "content": "Let's shift focus from the hurt to your inner strength. As the Bhagavad Gita reminds us, we are not our ego or external validation. You are more than this moment.",
+        "strategy": "Reframe Negative Thoughts",
+        "word_count": 30
+      },
+      {
+        "speaker": "user",
+        "content": "But it's hard to remember that when I feel like my contributions are being erased, and it's eating away at me, making me so angry and frustrated.",
+        "word_count": 27
+      },
+      {
+        "speaker": "assistant",
+        "content": "Take a deep breath, and let's acknowledge that pain. Remember, your worth isn't defined by external recognition. As Krishna says, we must learn to observe our emotions without becoming them.",
+        "strategy": "Stress Management",
+        "word_count": 30
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "scenario": "Anger",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "My brother still hasn't returned the money I lent him and acts like I'm overreacting whenever I bring it up.",
+        "word_count": 20
+      },
+      {
+        "speaker": "assistant",
+        "content": "Let's reframe your concerns, focusing on the love and care that prompted you to lend him money in the first place. As the Gita reminds us, attachment to outcomes can cause suffering.",
+        "strategy": "Reframe Negative Thoughts",
+        "word_count": 32
+      },
+      {
+        "speaker": "user",
+        "content": "But it's so frustrating, he just ignores me and I feel disrespected, like my money and feelings don't matter to him.",
+        "word_count": 21
+      },
+      {
+        "speaker": "assistant",
+        "content": "I can feel the hurt and frustration in your words. It sounds like you're feeling unseen and unvalued by your brother's actions. The Gita reminds us to observe our emotions, rather than be controlled by them.",
+        "strategy": "Reflective Statements",
+        "word_count": 36
+      },
+      {
+        "speaker": "user",
+        "content": "It's just so infuriating, I feel like I'm being taken advantage of and he's not even sorry, it's like my feelings are irrelevant to him.",
+        "word_count": 25
+      },
+      {
+        "speaker": "assistant",
+        "content": "I can sense the depth of your hurt and frustration. It's okay to feel that way, and I'm here to acknowledge your emotions. Your feelings matter, and it's natural to want to be seen and respected by your brother.",
+        "strategy": "Emotional Validation",
+        "word_count": 39
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "scenario": "Anger",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "I recently found out that one of my closest friends has been talking negatively about me behind my back.",
+        "word_count": 19
+      },
+      {
+        "speaker": "assistant",
+        "content": "I can sense the hurt and betrayal you're feeling. It's natural to wonder why someone close would speak negatively about you. Remember, their words reflect their own state, not yours.",
+        "strategy": "Reflective Statements",
+        "word_count": 30
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "scenario": "Anger",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "I've been passed over for promotion multiple times and now I feel resentful every time I go to work.",
+        "word_count": 19
+      },
+      {
+        "speaker": "assistant",
+        "content": "Let's explore this feeling of resentment together. Perhaps it's an opportunity to reflect on our attachment to external validation. As the Bhagavad Gita reminds us, our self-worth shouldn't be tied to worldly success.",
+        "strategy": "Provide Different Perspectives",
+        "word_count": 33
+      },
+      {
+        "speaker": "user",
+        "content": "That's easy to say, but it feels like no one recognizes my worth at work, and it's infuriating to see others promoted instead of me.",
+        "word_count": 25
+      },
+      {
+        "speaker": "assistant",
+        "content": "I can feel the frustration and hurt you're carrying. It's okay to acknowledge those feelings, just as Krishna acknowledges Arjuna's turmoil in the Gita. Your worth isn't defined by external recognition.",
+        "strategy": "Emotional Validation",
+        "word_count": 31
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "scenario": "Academic Stress",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "I failed an important exam and now I keep questioning whether I'm even capable anymore.",
+        "word_count": 15
+      },
+      {
+        "speaker": "assistant",
+        "content": "Let's reframe this setback, my friend. Perhaps it's an opportunity to learn and grow. As the Bhagavad Gita reminds us, we are not defined by our successes or failures, but by our efforts and intentions.",
+        "strategy": "Provide Different Perspectives",
+        "word_count": 35
+      },
+      {
+        "speaker": "user",
+        "content": "But what if I'm just not good enough? All my efforts and intentions, and I still failed... it's hard to shake off this feeling of inadequacy.",
+        "word_count": 26
+      },
+      {
+        "speaker": "assistant",
+        "content": "Let's breathe into this feeling of inadequacy together. Remember, it's okay to stumble. The Gita teaches us to focus on the process, not the outcome. You are more than this one exam.",
+        "strategy": "Stress Management",
+        "word_count": 32
+      },
+      {
+        "speaker": "user",
+        "content": "It's just hard to see my friends succeeding and feeling like I'm the only one falling behind... it's suffocating me with self-doubt.",
+        "word_count": 22
+      },
+      {
+        "speaker": "assistant",
+        "content": "Let's take a deep breath together. Remember, comparison is the thief of joy. Focus on your own path, and know that everyone's journey is unique. You are not alone, and you are enough.",
+        "strategy": "Stress Management",
+        "word_count": 33
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "scenario": "Academic Stress",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "I have several assignments due at once and I feel completely overwhelmed trying to manage everything.",
+        "word_count": 16
+      },
+      {
+        "speaker": "assistant",
+        "content": "Let's take a step back and breathe. Remember, we can only focus on one task at a time. As the Gita says, be present in the moment. Prioritize, and trust that each task will be done in its own time.",
+        "strategy": "Provide Different Perspectives",
+        "word_count": 40
+      },
+      {
+        "speaker": "user",
+        "content": "This is all so much, I feel like I'm drowning in deadlines and my mind is a jumbled mess, how do I even prioritize when everything seems equally important?",
+        "word_count": 29
+      },
+      {
+        "speaker": "assistant",
+        "content": "Take a deep breath, and let's simplify. The Gita reminds us to focus on the present. Let's break tasks into smaller, manageable pieces. What's the most pressing one right now?",
+        "strategy": "Stress Management",
+        "word_count": 30
+      },
+      {
+        "speaker": "user",
+        "content": "I'm still feeling so lost, my mind is racing and I just can't seem to calm down, everything feels like it's urgent and I'm running out of time.",
+        "word_count": 28
+      },
+      {
+        "speaker": "assistant",
+        "content": "Let's view this from a different angle, my friend. Imagine each task as a wave, and you're the surfer. Ride one wave at a time, and trust the others will follow.",
+        "strategy": "Provide Different Perspectives",
+        "word_count": 31
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "scenario": "Academic Stress",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "I got rejected from every college I applied to and now I feel embarrassed around my family.",
+        "word_count": 17
+      },
+      {
+        "speaker": "assistant",
+        "content": "Sweet one, remember that your worth isn't defined by external validation. As the Gita reminds us, our true self is untouched by worldly outcomes. Let's reframe this experience, focusing on the lessons learned and growth gained.",
+        "strategy": "Reframe Negative Thoughts",
+        "word_count": 36
+      },
+      {
+        "speaker": "user",
+        "content": "But it's hard to remember that when my parents keep asking what I'm going to do now, and I feel like I've let them down so much.",
+        "word_count": 27
+      },
+      {
+        "speaker": "assistant",
+        "content": "I sense the weight of their expectations on you. It's like the Gita says, we're often caught in the web of others' opinions. I'm here to hold space for your feelings, not to judge.",
+        "strategy": "Reflective Statements",
+        "word_count": 34
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "scenario": "Academic Stress",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "I'm close to graduating, but lately I've realized I may not even like the field I'm studying.",
+        "word_count": 17
+      },
+      {
+        "speaker": "assistant",
+        "content": "It's normal to question our path. The Bhagavad Gita reminds us to focus on the present moment. Let's explore your feelings and values, and see how they align with your studies.",
+        "strategy": "Stress Management",
+        "word_count": 31
+      },
+      {
+        "speaker": "user",
+        "content": "I feel so lost and anxious, all my friends seem to know what they're doing after graduation, but I'm just going through the motions, feeling unfulfilled and uncertain about my future.",
+        "word_count": 31
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "scenario": "Relationship Conflict",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "My partner and I keep having the same argument and it feels like neither of us is really listening anymore.",
+        "word_count": 20
+      },
+      {
+        "speaker": "assistant",
+        "content": "Let's explore this together. Perhaps you're both stuck in your own perspectives. The Gita reminds us to see through multiple lenses. Can you try to understand your partner's viewpoint, and I'll help you find a new way to communicate?",
+        "strategy": "Provide Different Perspectives",
+        "word_count": 39
+      },
+      {
+        "speaker": "user",
+        "content": "It's hard to see their side when I feel so hurt and unheard, but I want to try, I just don't know where to start or if we can ever move past this.",
+        "word_count": 33
+      },
+      {
+        "speaker": "assistant",
+        "content": "Let's gently shift your focus, allowing space for empathy. As the Gita teaches, seeing through another's eyes can be liberating. What if their words are a cry for understanding, just like yours?",
+        "strategy": "Provide Different Perspectives",
+        "word_count": 32
+      },
+      {
+        "speaker": "user",
+        "content": "It's just so hard to separate their words from the pain they're causing me, but I want to understand, I really do, it's just feeling like we're running out of time to fix this.",
+        "word_count": 34
+      },
+      {
+        "speaker": "assistant",
+        "content": "Let's breathe into the space between your pain and their words. Perhaps their actions stem from their own fears and doubts. Can you envision a place where understanding and empathy entwine?",
+        "strategy": "Provide Different Perspectives",
+        "word_count": 31
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "scenario": "Relationship Conflict",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "My parents strongly disapprove of the person I want to marry and I feel torn between everyone.",
+        "word_count": 17
+      },
+      {
+        "speaker": "assistant",
+        "content": "I can feel the weight of your dilemma. It's natural to want to please your parents while following your heart. Remember, your path is unique, just as the Gita teaches us to stay true to ourselves amidst life's challenges.",
+        "strategy": "Emotional Validation",
+        "word_count": 39
+      },
+      {
+        "speaker": "user",
+        "content": "It's just so hard, I feel like I'm being pulled in two different directions and it's tearing me apart, I don't know how to make everyone happy, including myself.",
+        "word_count": 29
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "scenario": "Relationship Conflict",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "Even after being together for years, I still feel emotionally distant from my partner sometimes.",
+        "word_count": 15
+      },
+      {
+        "speaker": "assistant",
+        "content": "I sense a longing for deeper connection in your words. It's as if the Gita's concept of 'detachment' is at play, reminding us that true intimacy lies beyond fleeting emotions. Your feelings are valid, and exploring them can bring you closer to your partner.",
+        "strategy": "Reflective Statements",
+        "word_count": 44
+      },
+      {
+        "speaker": "user",
+        "content": "It hurts to feel so disconnected, like we're just going through the motions, and I'm scared that this emptiness will never truly fade.",
+        "word_count": 23
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "scenario": "Relationship Conflict",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "My relationship ended recently and now I keep wondering whether I ignored problems for too long.",
+        "word_count": 16
+      },
+      {
+        "speaker": "assistant",
+        "content": "Let's reframe your thoughts, my friend. Perhaps you weren't ignoring problems, but rather, navigating them with the wisdom you had at the time. As the Gita reminds us, we can't always see the full path ahead.",
+        "strategy": "Reframe Negative Thoughts",
+        "word_count": 36
+      },
+      {
+        "speaker": "user",
+        "content": "But what if my wisdom wasn't enough, and I just delayed the inevitable, wasting time and hurting us both more in the end?",
+        "word_count": 23
+      },
+      {
+        "speaker": "assistant",
+        "content": "I sense a deep longing for self-awareness and growth in your words. It's natural to question our choices, but perhaps the wisdom was in the journey itself, not just the destination.",
+        "strategy": "Reflective Statements",
+        "word_count": 31
+      },
+      {
+        "speaker": "user",
+        "content": "But the pain of the end still feels like a reflection of my failures, and I'm left wondering if I'll ever be able to let go of the what-ifs.",
+        "word_count": 29
+      },
+      {
+        "speaker": "assistant",
+        "content": "Dear one, allow yourself to feel the pain, but don't let it define you. Remember, the Gita teaches us to observe our thoughts, not be bound by them. Breathe, and gently release the what-ifs.",
+        "strategy": "Stress Management",
+        "word_count": 34
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "scenario": "Existential Uncertainty",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "I'm 30 years old and I honestly don't know what direction my life is supposed to go in anymore.",
+        "word_count": 19
+      },
+      {
+        "speaker": "assistant",
+        "content": "Let's explore this together. Sometimes, uncertainty can be a catalyst for growth. As the Bhagavad Gita reminds us, our true nature is beyond fleeting desires. What are your deepest values and passions?",
+        "strategy": "Provide Different Perspectives",
+        "word_count": 32
+      },
+      {
+        "speaker": "user",
+        "content": "But how do I uncover those values and passions when everything feels empty and meaningless, like I'm just drifting through life without a purpose?",
+        "word_count": 24
+      },
+      {
+        "speaker": "assistant",
+        "content": "I can sense the depth of your uncertainty and feeling lost. It's okay to feel empty and without direction right now. The Bhagavad Gita reminds us that our true self is beyond these feelings. I'm here to support you in this journey.",
+        "strategy": "Emotional Validation",
+        "word_count": 42
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "scenario": "Existential Uncertainty",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "Sometimes I wonder whether all the pressure and hard work in life actually means anything in the end.",
+        "word_count": 18
+      },
+      {
+        "speaker": "assistant",
+        "content": "Let's explore this together. Perhaps the meaning we seek isn't in the outcome, but in the journey itself. As the Gita reminds us, our focus should be on the action, not the fruit of the action.",
+        "strategy": "Provide Different Perspectives",
+        "word_count": 36
+      },
+      {
+        "speaker": "user",
+        "content": "But what if the journey itself feels empty and pointless, just a series of meaningless tasks, leaving me with this haunting feeling of insignificance?",
+        "word_count": 24
+      },
+      {
+        "speaker": "assistant",
+        "content": "Maybe we're looking at purpose through a narrow lens. What if our tasks, though mundane, serve a greater whole? The Gita teaches us to see our actions as a form of service, shifting focus from self to others.",
+        "strategy": "Provide Different Perspectives",
+        "word_count": 38
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "scenario": "Existential Uncertainty",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "I've achieved many of the goals I once dreamed about, but I still feel emotionally empty.",
+        "word_count": 16
+      },
+      {
+        "speaker": "assistant",
+        "content": "I sense a deep longing within you, a feeling that transcends material achievements. It's as if your heart is whispering, \"There's more to life.\" I'm here to listen and support you in exploring this emptiness.",
+        "strategy": "Emotional Validation",
+        "word_count": 35
+      },
+      {
+        "speaker": "user",
+        "content": "But what is that 'more' that I'm searching for? It's like I'm staring into an abyss, unsure of what's missing or what's next, and it's terrifying.",
+        "word_count": 26
+      },
+      {
+        "speaker": "assistant",
+        "content": "Let's gently reframe this uncertainty as an opportunity for growth. The Bhagavad Gita reminds us that true fulfillment lies within. Perhaps this emptiness is a call to explore your inner world, to discover new aspects of yourself.",
+        "strategy": "Reframe Negative Thoughts",
+        "word_count": 37
+      },
+      {
+        "speaker": "user",
+        "content": "But how do I even start looking within when everything feels so hollow and uncertain, like I'm lost in darkness with no direction?",
+        "word_count": 23
+      },
+      {
+        "speaker": "assistant",
+        "content": "Let's view this darkness as a chance to rediscover your inner light. The Gita teaches us that even in uncertainty, we can find peace. Allow yourself to breathe into this emptiness, and trust that it will guide you toward self-discovery.",
+        "strategy": "Reframe Negative Thoughts",
+        "word_count": 40
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "scenario": "Existential Uncertainty",
+    "turns": [
+      {
+        "speaker": "user",
+        "content": "I constantly compare myself to others and it makes me feel like I have no real purpose.",
+        "word_count": 17
+      },
+      {
+        "speaker": "assistant",
+        "content": "I totally understand how painful that can be. The Bhagavad Gita reminds us to focus on our own path. Your worth isn't measured by others, but by your unique journey.",
+        "strategy": "Emotional Validation",
+        "word_count": 30
+      },
+      {
+        "speaker": "user",
+        "content": "But what if my journey isn't special or meaningful? What if I'm just drifting through life without a real purpose, while everyone else seems to know where they're going?",
+        "word_count": 29
+      },
+      {
+        "speaker": "assistant",
+        "content": "You are not alone in feeling this way. Remember, your path unfolds with each step. The Gita teaches us to let go of external validation and focus on our inner guidance.",
+        "strategy": "Stress Management",
+        "word_count": 31
+      }
+    ]
+  }
+]
